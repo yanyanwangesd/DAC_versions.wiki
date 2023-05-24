@@ -24,4 +24,10 @@ Then in the file **_Makefile_**, after the line `DivideAndCapture:	$(OBJECTS)
 add one more line of `DivideAndCapture:	$(OBJECTS)
 	$(F900)  $(OPTIONS) $(OBJECTS) $(LIBS) -o DAC `
 
-This can solve the compile error but will give a warning of overwrite the dac file. This warning can be ignored as it doesn't affect the execution. 
+This can solve the compile error but will give a warning of overwrite the dac file:
+
+_Makefile:75: warning: overriding commands for target DivideAndCapture_
+
+_Makefile:72: warning: ignoring old commands for target DivideAndCapture_
+
+This warning can be ignored as it doesn't affect the compilation and execution. 
