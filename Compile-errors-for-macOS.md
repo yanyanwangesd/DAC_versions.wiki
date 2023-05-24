@@ -12,7 +12,7 @@ Error (3) ... to be updated
 # Solutions
 ## The solution of error (1) 
 
-Error (1) occurred for macOS Ventura 13.4, Xcode 14.1, GCC 12.3. This error can be to solved to use Clang instead of gfortran compiler to generate the executable file DAC. To do this, one need to open the **_Makefile.build_**, add two lines after the line 'F90 = gfortran':
+Error (1) occurred for macOS Ventura 13.4, Xcode 14.1, GCC 12.3. This error can be to solved "brutally" by using Clang instead of gfortran compiler to generate the executable file DAC. To do this, one need to open the **_Makefile.build_**, add two lines after the line 'F90 = gfortran':
 
 `F900 = clang`
 
