@@ -31,3 +31,5 @@ _Makefile:75: warning: overriding commands for target DivideAndCapture_
 _Makefile:72: warning: ignoring old commands for target DivideAndCapture_
 
 This warning can be ignored as it doesn't affect the compilation and execution. 
+## The solution of error (2) 
+## The solution of error (3) 
