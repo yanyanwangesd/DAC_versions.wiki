@@ -11,14 +11,17 @@ Error (3) ... to be updated
 
 # Solutions
 ## The solution of error (1) 
-Can be to use Clang instead of gfortran compiler. To do this, one need to open the **_Makefile.build_**, then change the lines of:
 
-`F90 = gfortran`
+Error (1) occurred for macOS Ventura 13.4, Xcode 14.1, GCC 12.3. This error can be to solved to use Clang instead of gfortran compiler to generate the executable file DAC. To do this, one need to open the **_Makefile.build_**, add two lines after the line 'F90 = gfortran':
 
-`FOR = gfortran` 
+`F900 = clang`
 
-to be:
+`FOR0 = clang`
 
-`F90 = clang`
+Then in the file **_Makefile_**, after the line `DivideAndCapture:	$(OBJECTS)
+	$(F90)  $(OPTIONS) $(OBJECTS) $(LIBS) -o DAC `
 
-`FOR = clang`
+add one more line of `DivideAndCapture:	$(OBJECTS)
+	$(F900)  $(OPTIONS) $(OBJECTS) $(LIBS) -o DAC `
+
+This can solve the compile error but will give a warning of overwrite the dac file. This warning can be ignored as it doesn't affect the execution. 
