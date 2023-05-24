@@ -1,9 +1,13 @@
-Versions of macOS and Xcode (including the built-in CommandLineTools and Clang) sometimes cause compile problems. 
-Encountered errors during compiling (_make_ command) include:
-# Encountered errors
-(1) ld: unsupported tapi file type '!tapi-tbd' in YAML file '/Library/Developer/CommandLineTools/SDKs/MacOSX13.sdk/usr/lib/libSystem.tbd' for architecture x86_64
+Versions of macOS and Xcode (including the built-in CommandLineTools and Clang) sometimes cause compile problems with GCC. 
 
-(2) lSystem
+# Encountered errors
+Encountered errors during compiling (_make_ command) include:
+
+Error (1) ld: unsupported tapi file type '!tapi-tbd' in YAML file '/Library/Developer/CommandLineTools/SDKs/MacOSX13.sdk/usr/lib/libSystem.tbd' for architecture x86_64
+
+Error (2) lSystem
+
+Error (3) ... to be updated
 
 # Solutions
 ## The solution of error (1) 
