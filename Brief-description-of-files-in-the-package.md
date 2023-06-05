@@ -36,7 +36,7 @@ Different compilation platforms and their versions, for example, the XCode clang
 This folder will store the output .vtk files of the landscape of rivers, the river network, the divide, and the fine landscape that combines both river elevation and divide elevation. These .vtk files can be visualized in the software of ParaView. Some basic visualization tips in ParaView can be found [here on another wiki page](https://github.com/yanyanwangesd/DAC-weaksurfacelayer/wiki/Visualise-vtk-files-in-Paraview.). 
 
 ## _ASCII_ folder
-This folder will store the output ascii files of grid nodal attributes, divide, and river network-related attributes. These files can be post-processed for detailed model analysis. 
+This folder will store the output ascii files of grid nodal attributes, divide, and river network-related attributes. These files can be post-processed for detailed model analysis. Files and some general info can be found [here](https://github.com/yanyanwangesd/DAC_versions/wiki/ASCII-files-for-post-data-procession). 
 
 ## _RESTART_ folder
 This folder will store files named after the prefix of 'GeoFile'. These files store the grids, nodal attributes, river network and other important model parameters of user-prescribed model steps. These files can be used as the initials (topography) to restart the model at a specified timestep. 
