@@ -1,7 +1,7 @@
 DAC consists of a set of subroutines and library functions that are wrapped into the main program of **DivideAndCapture**. This wiki page explains briefly the functionality of each subroutine and other files in the package. (wiki page under development)
 
 # What's in the DAC package?
-A full DAC package folder includes subfolders of _NN_, _RUN5_, _ASCII_, _RESTART_, _HPC_, and a set of .f90 files and other supporting files. 
+Assume you download the full DAC package from GitHub. A full DAC package folder includes subfolders of _NN_, _RUN5_, _ASCII_, _RESTART_, _HPC_, and a set of .f90 files and other supporting files. Note that the subfolder _RUN5_, _ASCII_, _RESTART_ will be created with successful compilation if they were not initially in the main DAC package folder.
 
 ##  File _**init.dac**_ in the main folder
 This file is the input file. Parameter and variable values can be assigned here. 
@@ -35,11 +35,17 @@ Different compilation platforms and their versions, for example, the XCode clang
 ## _RUN5_ folder
 This folder will store the output .vtk files of the landscape of rivers, the river network, the divide, and the fine landscape that combines both river elevation and divide elevation. These .vtk files can be visualized in the software of ParaView. Some basic visualization tips in ParaView can be found [here on another wiki page](https://github.com/yanyanwangesd/DAC-weaksurfacelayer/wiki/Visualise-vtk-files-in-Paraview.). 
 
+Note this folder will be created with successful compilation if it is not initially in the main DAC folder. 
+
 ## _ASCII_ folder
 This folder will store the output ascii files of grid nodal attributes, divide, and river network-related attributes. These files can be post-processed for detailed model analysis. Files and some general info can be found [here](https://github.com/yanyanwangesd/DAC_versions/wiki/ASCII-files-for-post-data-procession). 
 
+Note this folder will be created with successful compilation if it is not initially in the main DAC folder. 
+
 ## _RESTART_ folder
 This folder will store files named after the prefix of 'GeoFile'. These files store the grids, nodal attributes, river network and other important model parameters of user-prescribed model steps. These files can be used as the initials (topography) to restart the model at a specified timestep. 
+
+Note this folder will be created with successful compilation if it is not initially in the main DAC folder. 
 
 ## _HPC_ folder
 This folder stores files that specify the rules for (batch) running models on high-performance computation clusters (hpc) of [ETH Euler](https://gitlab.ethz.ch/esd_public/DAC_release/-/wikis/hpc). 
