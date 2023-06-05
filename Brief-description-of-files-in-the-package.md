@@ -33,8 +33,10 @@ The file _**Makefile.build**_ is the supporting file for _**Makefile**_ that spe
 Different compilation platforms and their versions, for example, the XCode clang in macOS system, would potentially have compatibility problems when compiling. Users may check for individual errors or warnings for their system. 
 
 ## _RUN5_ folder
-This folder will store the output .vtk files of the landscape of rivers, the river network, the divide, and the fine landscape that combines both river elevation and divide elevation. These .vtk files can be visualized in the software of ParaView.  
+This folder will store the output .vtk files of the landscape of rivers, the river network, the divide, and the fine landscape that combines both river elevation and divide elevation. These .vtk files can be visualized in the software of ParaView. Some basic visualization tips in ParaView can be found [here on another wiki page](https://github.com/yanyanwangesd/DAC-weaksurfacelayer/wiki/Visualise-vtk-files-in-Paraview.). 
+
 ## _ASCII_ folder
+This folder will store the output ascii files of grid nodal attributes, divide, and river network-related attributes. These files can be post-processed for detailed model analysis. 
 
 ## _RESTART_ folder
 
