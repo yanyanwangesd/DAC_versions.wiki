@@ -23,7 +23,7 @@ These files are Fortran 90 files with the main program of **_DivideAndCapture.f9
 * _**calculate_delaunay.f90**_. It is the subroutine that calculates the Delaunay triangle grid.
 * **_find_network.f90_**. It is the subroutine that finds the receiver and donor relationship of nodes, and updates them in the geometry pointer arrays.  
 * **_find_precipitation.f90_**. It is the subroutine that 
-
+* ... to be continued.
 
 ##  File **_Makefile_** in the main folder
 This is the file that specifies the rules for compiling the .f90 files in the main folder and creates the executable program DAC. For example, which .f90 file needs to be compiled, the compiler to be used for each type of file, the libraries to be used (including the static libraries in the _NN_ folder, and some system libraries). And some basic commands, for example, the `make clean`, `make resclean`, and etc. 
@@ -42,7 +42,10 @@ This folder will store the output ascii files of grid nodal attributes, divide, 
 This folder will store files named after the prefix of 'GeoFile'. These files store the grids, nodal attributes, river network and other important model parameters of user-prescribed model steps. These files can be used as the initials (topography) to restart the model at a specified timestep. 
 
 ## _HPC_ folder
-This folder stores files that specify the rules for (batch) running models on high-performance computation clusters (hpc). 
+This folder stores files that specify the rules for (batch) running models on high-performance computation clusters (hpc) of [ETH Euler](https://gitlab.ethz.ch/esd_public/DAC_release/-/wikis/hpc). 
+
+This folder and the inside files are **NOT** necessary for using DAC on individual PCs. But may be used for hints of building and batch-running multiple DAC models on HPCs. 
+
 
 ##  Library file and supporting files in _NN_ folder
 This folder stores functions that deal with Delaunay triangulation, stack ordering of grid nodes, and other supporting functions. These are supposed to be "classical" functions that are not to be changed unless necessary. These files are in different programming languages, including Fortran (.f files), C++ and C (.c, .cc), and others. The file **_Makefile_** in this folder specifies how these function files should be compiled into the library file of **_libnn.a_**. The library file **_libnn.a_** will be used in the subroutines of DAC. 
