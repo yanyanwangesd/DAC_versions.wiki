@@ -20,8 +20,10 @@ These files are Fortran 90 files with the main program of **_DivideAndCapture.f9
 * _**initialize_parameters.f90**_. It is the subroutine to initialize the parameter values. Scalar parameters of channel head area, calculate at what length the channel slope will become steeper than the imposed channel head, and print warnings for certain conditions. 
 * _**initialize_geometry.f90**_. It is the subroutine to allocate space and type for geometry variables, mostly they are pointer arrays. Geometry variables include the number of initial nodes, the maximum number of grid nodes, node coordinates (x, y, z), and attributes attached to nodes (uplift, advection, erodibitlity, precipitation, erosion rate, local contributing area, and etc), grid parameters (neighbour nodes, neighbour triangles, and etc). In this subroutine, randomness is given to generate the initial triangular grid.  
 * _**reinit_geometry.f90**_. It is the subroutine that reads in the restart topography and river file to re-initialize the geometry variables.  
-* **_set_params_as_function.f90_**. It is the subroutine that 
-
+* **_set_params_as_function.f90_**. It is the subroutine that assigns values to geometry variables, in particular, the uplift, advection, precipitation, erodibility, and elevation according to the polynomial functions that are defined in the _**init.dac**_ file. 
+* _**calculate_delaunay.f90**_. It is the subroutine that calculates the Delaunay triangle grid.
+* **_find_network.f90_**. It is the subroutine that finds the receiver and donor relationship of nodes, and updates them in the geometry pointer arrays.  
+* **_find_precipitation.f90_**. It is the subroutine that 
 
 
 ##  Makefile
