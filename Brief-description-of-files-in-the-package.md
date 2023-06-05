@@ -8,10 +8,15 @@ This folder stores functions that deal with Delaunay triangulation, stack orderi
 
 The library is crucial to the successful computation of DAC. It has to be first of all built (compiled) correctly.
 
-To compile/built the library file **_libnn.a_**, one should run the command of _`make`_. The successful compilation will generate a set of object files (.o files) and the library file **_libnn.a_**. 
+To compile/built the library file **_libnn.a_**, one should run the command of _`make`_ in the directory of the _NN_ folder. The successful compilation will generate a set of object files (.o files) and the library file **_libnn.a_** in the _NN_ folder.
+
+Different compile tools (GCC, gfortran, clang, etc) would build the library slightly differently. Errors may happen if one use the library file that is built on another pc/operation system. Solution is to always build the library file on your own system. 
+
  
 ##  .f90 files in the main folder
-These files are Fortran 90 files that 
+These files are Fortran 90 files with the main program of **_DivideAndCapture.f90_** and the subroutine files.  
+* _**DivideAndCapture.f90**_. It is the main program that specifies the sequence order and conditions of subroutines to be used. 
+* _**floader.f90**_. It is 
 
 ##  Makefile
 
