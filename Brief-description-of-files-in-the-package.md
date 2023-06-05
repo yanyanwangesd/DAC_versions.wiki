@@ -22,7 +22,7 @@ These files are Fortran 90 files with the main program of **_DivideAndCapture.f9
 
 ##  File init.dac 
 
-## _HPC _folder
+## _HPC_folder
 
 ## _RUN5_ folder
 
