@@ -1,4 +1,4 @@
-DAC consists of a set of subroutines and library functions that are wrapped into the main program of **DivideAndCapture**. This wiki page explains briefly the functionality of each subroutine and other files in the package. (wiki page under development by YWANG)
+DAC consists of a set of subroutines and library functions that are wrapped into the main program of **DivideAndCapture**. This wiki page explains briefly the functionality of each subroutine and other files in the package. (wiki page under development)
 
 # What's in the DAC package?
 A full DAC package folder includes subfolders of _NN_, _RUN5_, _ASCII_, _RESTART_, _HPC_, and a set of .f90 files and other supporting files. 
@@ -14,9 +14,15 @@ Different compile tools (GCC, gfortran, clang, etc) would build the library slig
 
  
 ##  .f90 files in the main folder
-These files are Fortran 90 files with the main program of **_DivideAndCapture.f90_** and the subroutine files.  
+These files are Fortran 90 files with the main program of **_DivideAndCapture.f90_** and the subroutine files. I am going to explain these subroutines according to the order that they are used in the main program. 
 * _**DivideAndCapture.f90**_. It is the main program that specifies the sequence order and conditions of subroutines to be used. 
-* _**floader.f90**_. It is 
+* _**floader.f90**_. It is the subroutine to read the input values. It reads the **_init.dac_** file and assign values to the variables and parameter arrays that are used in other subroutines. 
+* _**initialize_parameters.f90**_. It is the subroutine to initialize the parameter values. Scalar parameters of channel head area, calculate at what length the channel slope will become steeper than the imposed channel head, and print warnings for certain conditions. 
+* _**initialize_geometry.f90**_. It is the subroutine to allocate space and type for geometry variables, mostly they are pointer arrays. Geometry variables include the number of initial nodes, the maximum number of grid nodes, node coordinates (x, y, z), and attributes attached to nodes (uplift, advection, erodibitlity, precipitation, erosion rate, local contributing area, and etc), grid parameters (neighbour nodes, neighbour triangles, and etc). In this subroutine, randomness is given to generate the initial triangular grid.  
+* _**reinit_geometry.f90**_. It is the subroutine that reads in the restart topography and river file to re-initialize the geometry variables.  
+* **_set_params_as_function.f90_**. It is the subroutine that 
+
+
 
 ##  Makefile
 
