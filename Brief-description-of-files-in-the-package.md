@@ -1,0 +1,19 @@
+DAC consists of a set of subroutines and library functions that are wrapped into the main program of **DivideAndCapture**. This wiki page explains briefly the functionality of each subroutine and other files in the package. (wiki page under development by YWANG)
+
+# What's in the DAC package?
+A full DAC package folder includes subfolders of _NN_, _RUN5_, _ASCII_, _RESTART_, _HPC_, and a set of .f90 files and other supporting files. 
+
+##  Library file and supporting files in _NN_ folder
+This folder stores functions that deal with Delaunay triangulation, stack ordering of grid nodes, and other supporting functions. These are supposed to be "classical" functions that are not to be changed unless necessary. These files are in different programming languages, including Fortran (.f files), C++ and C (.c, .cc), and others. The file **_Makefile_** in this folder specifies how these function files should be compiled into the library file of **_libnn.a_**. The library file **_libnn.a_** will be used in the subroutines of DAC. 
+
+The library is crucial to the successful computation of DAC. It has to be first of all built (compiled) correctly.
+
+To compile/built the library file **_libnn.a_**, one should run the command of _`make`_. The successful compilation will generate a set of object files (.o files) and the library file **_libnn.a_**. 
+ 
+##  .f90 files in the main folder
+These files are Fortran 90 files that 
+
+##  Makefile
+
+##  File init.dac 
+
