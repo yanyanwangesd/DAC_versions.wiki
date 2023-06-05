@@ -3,16 +3,13 @@ DAC consists of a set of subroutines and library functions that are wrapped into
 # What's in the DAC package?
 A full DAC package folder includes subfolders of _NN_, _RUN5_, _ASCII_, _RESTART_, _HPC_, and a set of .f90 files and other supporting files. 
 
-##  Library file and supporting files in _NN_ folder
-This folder stores functions that deal with Delaunay triangulation, stack ordering of grid nodes, and other supporting functions. These are supposed to be "classical" functions that are not to be changed unless necessary. These files are in different programming languages, including Fortran (.f files), C++ and C (.c, .cc), and others. The file **_Makefile_** in this folder specifies how these function files should be compiled into the library file of **_libnn.a_**. The library file **_libnn.a_** will be used in the subroutines of DAC. 
+##  File _**init.dac**_ in the main folder
+This file is the input file. Parameter and variable values can be assigned here. In general, users have to specify (1) the numerical parameters including the model run time, time step, output frequency, and etc. (2) the initial grid parameters including the number of grid nodes on x-direction, y-direction, the domain size, the initial random elevation range, and etc. (3) the dynamics of grid including maximum length or area to remove or add nodes, and etc. (4) boundary behaviours, including constant elevation, advection, and etc. (5) basic parameters for the stream power incision law, hack's law. (6) polynomial functions to define variable values as a function of space. The variables include uplift, advection, height, erodibility, precipitation. The space variables are x, y and z(the elevation).
 
-The library is crucial to the successful computation of DAC. It has to be first of all built (compiled) correctly.
+Different branches have slightly different variables and parameters in the settings. 
 
-To compile/built the library file **_libnn.a_**, one should run the command of _`make`_ in the directory of the _NN_ folder. The successful compilation will generate a set of object files (.o files) and the library file **_libnn.a_** in the _NN_ folder.
+Users should set up this file properly for a successful and reasonable model run.
 
-Different compile tools (GCC, gfortran, clang, etc) would build the library slightly differently. Errors may happen if one use the library file that is built on another pc/operation system. Solution is to always build the library file on your own system. 
-
- 
 ##  .f90 files in the main folder
 These files are Fortran 90 files with the main program of **_DivideAndCapture.f90_** and the subroutine files. I am going to explain these subroutines according to the order that they are used in the main program. 
 * _**DivideAndCapture.f90**_. It is the main program that specifies the sequence order and conditions of subroutines to be used. 
@@ -28,9 +25,9 @@ These files are Fortran 90 files with the main program of **_DivideAndCapture.f9
 
 ##  Makefile
 
-##  File init.dac 
 
-## _HPC_folder
+
+## _HPC_ folder
 
 ## _RUN5_ folder
 
@@ -38,3 +35,11 @@ These files are Fortran 90 files with the main program of **_DivideAndCapture.f9
 
 ## _RESTART_ folder
 
+##  Library file and supporting files in _NN_ folder
+This folder stores functions that deal with Delaunay triangulation, stack ordering of grid nodes, and other supporting functions. These are supposed to be "classical" functions that are not to be changed unless necessary. These files are in different programming languages, including Fortran (.f files), C++ and C (.c, .cc), and others. The file **_Makefile_** in this folder specifies how these function files should be compiled into the library file of **_libnn.a_**. The library file **_libnn.a_** will be used in the subroutines of DAC. 
+
+The library is crucial to the successful computation of DAC. It has to be first of all built (compiled) correctly.
+
+To compile/built the library file **_libnn.a_**, one should run the command of _`make`_ in the directory of the _NN_ folder. The successful compilation will generate a set of object files (.o files) and the library file **_libnn.a_** in the _NN_ folder.
+
+Different compile tools (GCC, gfortran, clang, etc) would build the library slightly differently. Errors may happen if one use the library file that is built on another pc/operation system. Solution is to always build the library file on your own system. 
