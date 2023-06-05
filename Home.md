@@ -1,1 +1,1 @@
-Wiki pages are under development. Please find some old documentation [here](https://gitlab.ethz.ch/esd_public/DAC_release/-/wikis/home).
+Wiki pages are under development. In addition to the wiki pages here, please find some old documentation [here](https://gitlab.ethz.ch/esd_public/DAC_release/-/wikis/home).
