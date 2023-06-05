@@ -39,9 +39,10 @@ This folder will store the output .vtk files of the landscape of rivers, the riv
 This folder will store the output ascii files of grid nodal attributes, divide, and river network-related attributes. These files can be post-processed for detailed model analysis. 
 
 ## _RESTART_ folder
+This folder will store files named after the prefix of 'GeoFile'. These files store the grids, nodal attributes, river network and other important model parameters of user-prescribed model steps. These files can be used as the initials (topography) to restart the model at a specified timestep. 
 
 ## _HPC_ folder
-
+This folder stores files that specify the rules for (batch) running models on high-performance computation clusters (hpc). 
 
 ##  Library file and supporting files in _NN_ folder
 This folder stores functions that deal with Delaunay triangulation, stack ordering of grid nodes, and other supporting functions. These are supposed to be "classical" functions that are not to be changed unless necessary. These files are in different programming languages, including Fortran (.f files), C++ and C (.c, .cc), and others. The file **_Makefile_** in this folder specifies how these function files should be compiled into the library file of **_libnn.a_**. The library file **_libnn.a_** will be used in the subroutines of DAC. 
