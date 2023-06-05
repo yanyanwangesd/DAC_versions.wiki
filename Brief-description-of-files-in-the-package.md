@@ -4,9 +4,11 @@ DAC consists of a set of subroutines and library functions that are wrapped into
 A full DAC package folder includes subfolders of _NN_, _RUN5_, _ASCII_, _RESTART_, _HPC_, and a set of .f90 files and other supporting files. 
 
 ##  File _**init.dac**_ in the main folder
-This file is the input file. Parameter and variable values can be assigned here. In general, users have to specify (1) the numerical parameters including the model run time, time step, output frequency, and etc. (2) the initial grid parameters including the number of grid nodes on x-direction, y-direction, the domain size, the initial random elevation range, and etc. (3) the dynamics of grid including maximum length or area to remove or add nodes, and etc. (4) boundary behaviours, including constant elevation, advection, and etc. (5) basic parameters for the stream power incision law, hack's law. (6) polynomial functions to define variable values as a function of space. The variables include uplift, advection, height, erodibility, precipitation. The space variables are x, y and z(the elevation).
+This file is the input file. Parameter and variable values can be assigned here. 
 
-Different branches have slightly different variables and parameters in the settings. 
+In general, users have to specify (1) the numerical parameters including the model run time, time step, output frequency, and etc. (2) the initial grid parameters including the number of grid nodes on x-direction, y-direction, the domain size, the initial random elevation range, and etc. (3) the dynamics of grid including maximum length or area to remove or add nodes, and etc. (4) boundary behaviours, including constant elevation, advection, and etc. (5) basic parameters for the stream power incision law, hack's law. (6) polynomial functions to define variable values as a function of space. The variables include uplift, advection, height, erodibility, precipitation. The space variables are x, y and z(the elevation).
+
+Different branches have slightly different variables and parameters to set in this file. 
 
 Users should set up this file properly for a successful and reasonable model run.
 
@@ -23,17 +25,21 @@ These files are Fortran 90 files with the main program of **_DivideAndCapture.f9
 * **_find_precipitation.f90_**. It is the subroutine that 
 
 
-##  Makefile
+##  File **_Makefile_** in the main folder
+This is the file that specifies the rules for compiling the .f90 files in the main folder and creates the executable program DAC. For example, which .f90 file needs to be compiled, the compiler to be used for each type of file, the libraries to be used (including the static libraries in the _NN_ folder, and some system libraries). And some basic commands, for example, the `make clean`, `make resclean`, and etc. 
 
+The file _**Makefile.build**_ is the supporting file for _**Makefile**_ that specifies the compilers, libraries and build rules. 
 
-
-## _HPC_ folder
+Different compilation platforms and their versions, for example, the XCode clang in macOS system, would potentially have compatibility problems when compiling. Users may check for individual errors or warnings for their system. 
 
 ## _RUN5_ folder
-
+This folder will store the output .vtk files of the landscape of rivers, the river network, the divide, and the fine landscape that combines both river elevation and divide elevation. These .vtk files can be visualized in the software of ParaView.  
 ## _ASCII_ folder
 
 ## _RESTART_ folder
+
+## _HPC_ folder
+
 
 ##  Library file and supporting files in _NN_ folder
 This folder stores functions that deal with Delaunay triangulation, stack ordering of grid nodes, and other supporting functions. These are supposed to be "classical" functions that are not to be changed unless necessary. These files are in different programming languages, including Fortran (.f files), C++ and C (.c, .cc), and others. The file **_Makefile_** in this folder specifies how these function files should be compiled into the library file of **_libnn.a_**. The library file **_libnn.a_** will be used in the subroutines of DAC. 
