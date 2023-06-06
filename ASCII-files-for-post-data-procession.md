@@ -1,4 +1,4 @@
-DAC outputs ASCII files for post data processing. These files are stored in folder of _ASCII_. Please note that each individual DAC branch may have different outputs of ASCII files. 
+DAC outputs ASCII files for post data processing. These files are stored in folder of _ASCII_. Please note that each individual DAC branch may have different outputs of ASCII files. If you find the individual ascii file is different from what's documented below, it is always helpful to check the subroutine **_write_ascii.f90_** or _**output_z_tau.f90**_ to see how data is written into files.
 
 ## file name
 ASCII files is named with its content and timestep. For examples, erosion_rate0004500 is the erosion rate at model run 4500 time steps. If time step dt is 100 yrs, then this file stores the erosion rate at model run 450000 yrs. 
