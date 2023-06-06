@@ -29,9 +29,10 @@ These files are Fortran 90 files with the main program of **_DivideAndCapture.f9
 * **_find_strahler.f90_**. It is the subroutine to find the strahler order of rivers. 
 * **_find_catchment.f90_**. It is the subroutine to find the outlet node of each node. In DAC, a node either flows to another node (its receiver), or it is a local minimum (meaning that it flows to nowhere, like a closed lake). For a node that flows to nowhere (defined as having no receivers), it plays as the outlet of a catchment. 
 * **_uplift_and_advect.f90_**. It is the subroutine to update the x, y coordinates due to advection, and z due to uplift of grid nodes.
-* **_add_remove_nodes.f90_**. It is another fundamental algorithm of DAC. This subroutine calculates the precise divide location and height from grid (river) nodes. If no divide is found between two grid (river) nodes, a capture event is recorded. See the DAC model paper of [Goren et al (2014)](https://onlinelibrary.wiley.com/doi/full/10.1002/esp.3514) for details. 
- 
-* **_erode.f90_**
+* **_captures_and_divides.f90_**. It is another fundamental algorithm of DAC. This subroutine calculates the precise divide location and height from grid (river) nodes. If no divide is found between two grid (river) nodes, a capture event is recorded. See the DAC model paper of [Goren et al (2014)](https://onlinelibrary.wiley.com/doi/full/10.1002/esp.3514) for details. 
+* **_add_remove_nodes.f90_**. It is the subroutine to dynamically remove or add nodes to the model. This subroutine is likely to cause some grid remeshing problems. 
+* **_find_discharge.f90_**. 
+* **_erode.f90_** 
 
  
 *  ...
