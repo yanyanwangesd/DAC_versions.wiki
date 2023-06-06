@@ -27,7 +27,12 @@ These files are Fortran 90 files with the main program of **_DivideAndCapture.f9
 * **_reboundary.f90_**. It is the subroutine to re-assuring the four corner grid nodes are labeled correctly. Currently, DAC only simulates rectangular domains. So four corner grid nodes will define the rectangular domain. These four grid nodes must be labeled correctly for calculations and node movement. 
 * **_find_order.f90_**. It is the subroutine that calculates the stack order of all grid nodes. The stack order decides the order of the sequence of erosion calculation of nodes. The stack order is one of the fundamental algorithms of fluvial erosion calculation of DAC. See the related paper of [Braun and Willett (2013)](https://www.sciencedirect.com/science/article/pii/S0169555X12004618) for technical details. 
 * **_find_strahler.f90_**. It is the subroutine to find the strahler order of rivers. 
-* **_find_catchment.f90_**. It is the subroutine to find the outlet node of each node. In DAC, a node either flows to another node (its receiver), or it is a local minimum (meaning that it flows to nowhere, like a closed lake). For a node that flows to nowhere (defined as having no receivers), it defines a catchment. 
+* **_find_catchment.f90_**. It is the subroutine to find the outlet node of each node. In DAC, a node either flows to another node (its receiver), or it is a local minimum (meaning that it flows to nowhere, like a closed lake). For a node that flows to nowhere (defined as having no receivers), it plays as the outlet of a catchment. 
+* **_uplift_and_advect.f90_**. It is the subroutine to update the x, y coordinates due to advection, and z due to uplift of grid nodes.
+* **_add_remove_nodes.f90_**. It is another fundamental algorithm of DAC. This subroutine calculates the precise divide location and height from grid (river) nodes. If no divide is found between two grid (river) nodes, a capture event is recorded. See the DAC model paper of [Goren et al (2014)](https://onlinelibrary.wiley.com/doi/full/10.1002/esp.3514) for details. 
+ 
+* **_erode.f90_**
+
  
 *  ...
 * ... to be continued.
