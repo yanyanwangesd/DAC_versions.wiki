@@ -9,7 +9,7 @@ Follow the steps one-by-one below:
 1. Open the init.dac file in the DAC main folder with your text editor, set model geometries and parameters. Save all the changes. Some tips for setting the inputs are [here](https://github.com/yanyanwangesd/DAC_versions/wiki/Handy-workflow-to-set-inputs-in-init.dac).
 1. In the terminal, cd to the NN folder in the DAC main folder, run `make`. This is to compile files in the NN folder to generate a library file.
 1. In the terminal, cd back to the DAC main folder, run `make`. This is to compile related files in the main folder.
-1. In the terminal, run `./dac`. This is to run the DAC program. 
+1. In the terminal, run `./DAC`. This is to run the DAC program. 
 1. In the terminal window, warnings, write outputs, or error messages will be shown during the run.
 1. ASCII files are stored in the ASCII folder. VTK files are stored in the RUN5 folder. GeoFiles are stored in the RESTART folder. The three folders are under the DAC main folder. 
 1. VTK files can be [visualized with ParaView](https://github.com/yanyanwangesd/DAC-weaksurfacelayer/wiki/Visualise-vtk-files-in-Paraview.). [ASCII files](https://github.com/yanyanwangesd/DAC_versions/wiki/ASCII-files-for-post-data-procession) can be read with most programming software. GeoFiles can be read with DAC. 
