@@ -12,4 +12,4 @@ Follow the steps one-by-one below:
 1. In the terminal, run `./dac`. This is to run the DAC program. 
 1. In the terminal window, warnings, write outputs, or error messages will be shown during the run.
 1. ASCII files are stored in the ASCII folder. VTK files are stored in the RUN5 folder. GeoFiles are stored in the RESTART folder. The three folders are under the DAC main folder. 
-1. VTK files can be visualized with ParaView. ASCII files can be read with most programming software. GeoFiles can be read with DAC. 
+1. VTK files can be visualized with ParaView. [ASCII files](https://github.com/yanyanwangesd/DAC_versions/wiki/ASCII-files-for-post-data-procession) can be read with most programming software. GeoFiles can be read with DAC. 
