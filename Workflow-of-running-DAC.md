@@ -1,0 +1,15 @@
+Follow the steps one-by-one below:
+
+1. Configure your computer with proper compilers, library linkers, and some command tools.  
+   1. for MacOS system, you need XCode, CommandLineTool, GCC, gfortran installed.
+   1. for Windows and Linux systems, you need GCC, gfortran, make, installed.
+1. Configure your computer with a text editor. Xcode, or python script editors (spyder, etc.), Programmer's Notepad or other text editors that are working on your system.
+1. Configure your computer with a visualization tool. Paraview is recommended.
+1. Download a DAC package and unzip it to your disk. Hereafter, I will refer to the DAC package folder as the 'DAC main folder'.
+1. Open the init.dac file in the DAC main folder with your text editor, set model geometries and parameters. Save all the changes.
+1. In terminal, cd to the NN folder in the DAC main folder, run `make`. This is to compile files in the NN folder to generate a library file.
+1. In the terminal, cd back to the DAC main folder, run `make`. This is to compile related files in the main folder.
+1. In the terminal, run `./dac`. This is to run the DAC program. 
+1. In the terminal window, warnings, write outputs, or error messages will be shown during the run.
+1. ASCII files are stored in the ASCII folder. VTK files are stored in the RUN5 folder. GeoFiles are stored in the RESTART folder. The three folders are under the DAC main folder.
+1. VTK files can be visualized with ParaView. ASCII files can be read with most programming software. GeoFiles can be read with DAC. 
