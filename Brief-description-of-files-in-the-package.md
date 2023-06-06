@@ -21,8 +21,15 @@ These files are Fortran 90 files with the main program of **_DivideAndCapture.f9
 * _**reinit_geometry.f90**_. It is the subroutine that reads in the restart topography and river file to re-initialize the geometry variables.  
 * **_set_params_as_function.f90_**. It is the subroutine that assigns values to geometry variables, in particular, the uplift, advection, precipitation, erodibility, and elevation according to the polynomial functions that are defined in the _**init.dac**_ file. 
 * _**calculate_delaunay.f90**_. It is the subroutine that calculates the Delaunay triangle grid.
-* **_find_network.f90_**. It is the subroutine that finds the receiver and donor relationship of nodes, and updates them in the geometry pointer arrays.  
-* **_find_precipitation.f90_**. It is the subroutine that 
+* **_find_network.f90_**. It is the subroutine to find the donor and receiver relationship of grid (river) nodes based on the steepest descent algorithm at the beginning of a model, or it is used to find the neighbour nodes list. The iflag in the input decides which function it plays.
+* **_find_precipitation.f90_**. It is the subroutine that prescribes orographic precipitation. Currently, the orographic precipitation is not fully implemented. This function is not used in every branch of DAC. 
+* **_find_polygon_surface.f90_**. It is the subroutine that calculates the surface area attached to each grid node. The surface area is **NOT** the upstream drainage area of this grid point. The surface area is the local contributing area (flowing) to the grid node. It is calculated from the Voronoi cells. 
+* **_reboundary.f90_**. It is the subroutine to re-assuring the four corner grid nodes are labeled correctly. Currently, DAC only simulates rectangular domains. So four corner grid nodes will define the rectangular domain. These four grid nodes must be labeled correctly for calculations and node movement. 
+* **_find_order.f90_**. It is the subroutine that calculates the stack order of all grid nodes. The stack order decides the order of the sequence of erosion calculation of nodes. The stack order is one of the fundamental algorithms of fluvial erosion calculation of DAC. See the related paper of [Braun and Willett (2013)](https://www.sciencedirect.com/science/article/pii/S0169555X12004618) for technical details. 
+* **_find_strahler.f90_**. It is the subroutine to find the strahler order of rivers. 
+* **_find_catchment.f90_**. It is the subroutine to find the outlet node of each node. In DAC, a node either flows to another node (its receiver), or it is a local minimum (meaning that it flows to nowhere, like a closed lake). For a node that flows to nowhere (defined as having no receivers), it defines a catchment. 
+ 
+*  ...
 * ... to be continued.
 
 ##  File **_Makefile_** in the main folder
