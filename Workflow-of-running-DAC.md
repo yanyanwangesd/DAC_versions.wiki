@@ -2,9 +2,9 @@ Follow the steps one-by-one below:
 
 1. Configure your computer with proper compilers, library linkers, and some command tools.  
    1. for MacOS system, you need XCode, CommandLineTool, GCC, gfortran installed.
-   1. for Windows and Linux systems, you need GCC, gfortran, make, installed.
-1. Configure your computer with a text editor. Xcode, or python script editors (spyder, etc.), Programmer's Notepad or other text editors that are working on your system.
-1. Configure your computer with a visualization tool. Paraview is recommended.
+   1. for Windows and Linux systems, you need GCC, gfortran, make, installed. 
+1. Install a text editor if you don't have one. Xcode, or python script editors (spyder, etc.), Programmer's Notepad or other text editors that are working on your system. This text editor must be able to open Fortran files, and text files.
+1. Install a visualization tool for VTK files. Paraview is recommended.
 1. Download a DAC package and unzip it to your disk. Hereafter, I will refer to the DAC package folder as the 'DAC main folder'.
 1. Open the init.dac file in the DAC main folder with your text editor, set model geometries and parameters. Save all the changes. Some tips for setting the inputs are [here](https://github.com/yanyanwangesd/DAC_versions/wiki/Handy-workflow-to-set-inputs-in-init.dac).
 1. In the terminal, cd to the NN folder in the DAC main folder, run `make`. This is to compile files in the NN folder to generate a library file.
