@@ -1,3 +1,8 @@
+If you are developing new branches of DAC, some of the info on this wiki page might be helpful for debugging. If you are simply using existing DAC branches and encounter errors running DAC, please check another wiki page. 
+
+# Common errors
+
+
 # subroutine _add_remove_nodes_ 
 
 The neighbour array **geometry%nn** is not updated together with geometry%nb, or network%receiver, and others when add or remove one node. This may cause problems, especially for node removal, or manually assigning receiver relationships based on the neighbour array **geometry%nn**. 
