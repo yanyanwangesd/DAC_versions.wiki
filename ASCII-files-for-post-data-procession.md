@@ -12,6 +12,9 @@ This file stores the erosion rate of node i. Column 1 is: erosion_rate(i)
 ## river_network****
 This file stores the donor-receiver pairs of the river network. Column 1 is the donor node, column 2 is the receiver node of column 1. 
 
+## catchment****
+This file stores the catchment of nodes. For example, ...
+
 ## tau_z****
 This file stores hydrology attributes on node i. Column 1-z(i); Column 2-Response time of node tau(i); Column 3- chi star (i), uplift and precipitation corrected; Column 4- normal Chi(i);Column 5-catchment(i), name of the catchment that node i belongs to; Column 6-drainage area (i).
 
