@@ -21,7 +21,7 @@ The parameter **_Xc_** defines how close the channel head is to the water divide
 * (3) The Xc should respect the grid size in another level that improper Xc/dx would lead to river routing/ add and remove node problem on the front and back boundary. A problematic example setting is attached here [init.dac](uploads/8b6885ec155a9f913ce0925005cad7aa/init.dac) The bug needs to be fixed. 
 If change m=0.5 to m=0.49, this problem disappears for the same setting. 
 
-* (4) Small Xc may lead to flickering at steady state. The flickering problem is documented [here](https://github.com/yanyanwangesd/DAC_versions/wiki/Unstable-divide-solution).
+* (4) Small Xc may lead to flickering at steady state. The flickering problem is documented [here](https://github.com/yanyanwangesd/DAC_versions/wiki/Unstable-divide-solution-and-flickering).
 
 ## lmax, the maximum distance between two nodes that connect with each other before adding a new node
 This parameter is given by **_lmax_**. This parameter characterizes the distance between two existing connected river nodes. 
