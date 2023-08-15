@@ -5,7 +5,7 @@ The flickering is not physical and should be fixed if a model has flickering. Th
 There are some quantitative relationships to be met to suppress the flickering. Hack's law parameters in DAC are Ka and h which are used to specify channel head area where Ac = Ka*Xc^h. Consider steady state that erosion balances uplift rate, channel head slope S1 = (U/K/Xc^hm/Ka^m)^(1/n). Max diffusive slope of channel head S2 = U*Xc/Kf. To suppress flickering, the following must be met:
 * S1<theta
 * S1<S2
-* theta-S1 is greater than some critical values. This critical value seems to be dependent on theta and Kf.
+* theta-S1 is greater than some critical values. This critical value seems to be dependent on theta and Kf. Some combinations of theta and S1 are: (1) theta (21 degree), S1 (7.8de degree) (2) theta (35 degree), S1 (13.4 degree) (3)...
 
 To met the relations above, tricks are:
 * change U/K ratios
