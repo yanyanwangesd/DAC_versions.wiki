@@ -7,7 +7,7 @@ There are some quantitative relationships to be met to suppress the flickering. 
 * S1<S2
 * theta-S1 is greater than some critical values. This critical value seems to be dependent on theta and Kf. Some combinations of theta and S1 are: (1) theta (21 degree), S1 (7.8 degree) (2) theta (35 degree), S1 (13.4 degree) (3)...
 
-To met the relations above, tricks are:
+To meet the relations above, tricks are:
 * change U/K ratios
 * increase theta, this works well for small Xc
 * increase Xc
