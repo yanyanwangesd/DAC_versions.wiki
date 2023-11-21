@@ -9,3 +9,4 @@ Wiki pages are under development. In addition to the wiki pages here, please fin
     * [outputs in the ASCII folder](https://github.com/yanyanwangesd/DAC_versions/wiki/ASCII-files-for-post-data-procession)
     * [VTK files](https://github.com/yanyanwangesd/DAC-weaksurfacelayer/wiki/Visualise-vtk-files-in-Paraview.)
 * Compilation problems
+    * [Compile errors for macOS](https://github.com/yanyanwangesd/DAC_versions/wiki/Compile-errors-for-macOS)
