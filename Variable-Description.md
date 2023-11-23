@@ -11,7 +11,7 @@ the respective module is imported in the subroutine.
 
 * **nnode_max** maximum number nodes allowed, initialized as 5*nnode
 
-* **nnmax** maximum number of neighbour nodes per node
+* **nnmax** maximum number of neighbour nodes per node (initialized as 12)
 
 * **xl, yl, zl:** double, spatial extent of domain in x and y direction
 maximum elevation of inital landscape
