@@ -9,7 +9,7 @@ the respective module is imported in the subroutine.
 
 * **nnode** total number of nodes
 
-* **nnode_max** maximum number of allowed nodes (initialized as 5 times nnode)
+* **nnode_max** maximum number nodes allowed, initialized as 5*nnode
 
 * **nnmax** maximum number of neighbour nodes per node
 
