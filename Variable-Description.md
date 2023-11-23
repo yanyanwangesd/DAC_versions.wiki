@@ -18,7 +18,7 @@ maximum elevation of inital landscape
 
 * **x,y,z,u,v,w:** arrays, length nnode_max. x,y,z location and elevation of node. u,v,w velocities in respective direcitons.
 
-* **fix** array length nnode_max
+* **fix** array length nnode_max, stores information if point is boundary point. Equals 0 if it is not. 1, 2, 3 or 4 for left,  right, upper and lower boundary (assuming a rectangular geometry).
 
 ### Module DELAUNAY (del)
 Stores the triangulation
