@@ -1,5 +1,8 @@
 The variables in DAC are stored in modules which are defined in module_definitions.f90
-The following gives a brief overview of the variables in some modules and what they are used for, based on teh branch DAC_general_text_input.
+The following gives a brief overview of some the variables in modules and what they are used for, based on the branch DAC_general_text_input.
+
+Note that a variable val of the module mod can be accessed from anywhere in the model via mod%val, provided
+the respective module is imported in the subroutine.
 
 
 ### Module GEOMETRY (geom)
@@ -15,6 +18,7 @@ maximum elevation of inital landscape
 
 * **x,y,z,u,v,w:** arrays, length nnode_max. x,y,z location and elevation of node. u,v,w velocities in respective direcitons.
 
+* **fix** array length nnode_max
 
 ### Module DELAUNAY (del)
 Stores the triangulation
@@ -26,5 +30,9 @@ Stores the triangulation
 
 
 ### Module NETWORK (netw)
+* **nnode** integer, number of nodes, is often (always?) equal to geometry%nnode
+* **ndon** array, length network%nnode, number of donors for each node (can be more than one!)
+* **donors** array, nnode rows and some coloumns (enough). Is initialized with 0s. donors(:,i) has exactly ndon(i) nonzero entries consisting of all donor nodes, rest is zero. 
+For example: Node 5 has 3 donors: 1,7 and 19. That means ndon(5)=3 and donors(:,5)= 1 7 19 0 0 0 ...
+* **receiver** array, length nnode. receiver(i) stores the receiver of node i. Following the previous example, receiver(1) = receiver(7) = receiver(19) = 5. We don't know the receiver of 5. The receiver can be 0, in case of no receiver (e.g. for boundary nodes).
 
- 
