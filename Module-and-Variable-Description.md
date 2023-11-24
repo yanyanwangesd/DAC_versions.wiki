@@ -1,24 +1,24 @@
-The variables in DAC are stored in modules which are defined in module_definitions.f90
+The variables in DAC are stored in modules which are defined in 'module_definitions.f90'.
 The following gives a brief overview of some the variables in modules and what they are used for, based on the branch DAC_general_text_input.
 
-Note that a variable val of the module mod can be accessed from anywhere in the model via mod%val, provided
-the respective module is imported in the subroutine.
+**Generally: a variable 'val' of the module 'mod' can be accessed from anywhere in the model via 'mod%val'**
+(provided the respective module is imported in the subroutine)
 
 
 ### Module GEOMETRY (geom)
 
-* **nnode** total number of nodes
+* **nnode** integer, total number of nodes
 
-* **nnode_max** maximum number of nodes allowed, initialized as 5*nnode
+* **nnode_max** integer, maximum number of nodes allowed, initialized as 5*nnode
 
-* **nnmax** maximum number of neighbour nodes per node (initialized as 12)
+* **nnmax** integer, maximum number of neighbour nodes per node, initialized as 12 (a node is a neighbour if they are connected in the triangulation)
 
-* **xl, yl, zl:** double, spatial extent of domain in x and y direction
+* **xl, yl, zl** double, spatial extent of domain in x and y direction
 maximum elevation of inital landscape
 
-* **x,y,z,u,v,w:** arrays, length nnode_max. x,y,z location and elevation of node. u,v,w velocities in respective direcitons.
+* **x,y,z,u,v,w** arrays, length nnode_max. x,y,z location and elevation of node. u,v,w velocities in respective diretions.
 
-* **fix** array length nnode_max, stores information if point is boundary point. Equals 0 if it is not. 1, 2, 3 or 4 for left,  right, upper and lower boundary (assuming a rectangular geometry).
+* **fix** array length nnode_max, stores information if point is boundary point. 0 for non-boundary (inner) points. 1, 2, 3 or 4 for left,  right, upper and lower boundary (assuming a rectangular geometry).
 
 ### Module DELAUNAY (del)
 Stores the triangulation
