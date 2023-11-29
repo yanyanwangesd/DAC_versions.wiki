@@ -1,7 +1,7 @@
 Follow the steps one by one below:
 
-1. Configure your computer with proper compilers, library linkers, and some command tools.  
-   1. for MacOS system, you need XCode, CommandLineTool, GCC, gfortran installed.
+1. Configure your computer with proper compilers, library linkers, and some command tools. [See more details here.](https://github.com/yanyanwangesd/DAC_versions/wiki/Configure-your-laptop-with-necessary-compilers-and-supporting-software)
+   1. for MacOS system, you need XCode, CommandLineTool, GCC, gfortran installed. 
    1. for Windows and Linux systems, you need GCC, gfortran, make, installed. 
 1. Install a text editor if you don't have one. Xcode, or Python script editors (spyder, etc.), Programmer's Notepad or other text editors that are working on your system. This text editor must be able to open Fortran files, and text files.
 1. Install a visualization tool for VTK files. [ParaView](https://www.paraview.org/) is recommended.
