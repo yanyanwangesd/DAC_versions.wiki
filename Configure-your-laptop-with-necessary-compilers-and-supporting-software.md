@@ -12,8 +12,9 @@
 3) Install Windows terminal. See the documentation [here](https://docs.microsoft.com/en-us/windows/terminal/install/ ).
 4) Use the Windows Terminal to install Windows Subsystem for Linus (**wsl**). You can intall it by run this command in the Windows Terminal `wsl -install`. See the documentation [here](https://docs.microsoft.com/en-us/windows/wsl/install). But before you install wsl, you need to check if the **wsl** is an available feature for Windows. In Windows Search Bar, look for "Turn Windows features on or off". Launch it and scroll down until you find "Windows Subsystem for Linux". You will find it not checked. So you neeed check it and then you PC will ask for a reboot. 
 5) Set up your Linus user info. See the documentation [here](https://docs.microsoft.com/en-us/windows/wsl/setup/environment#set-up-your-linux-user-info). 
-6) Once the **wsl** is installed, use command wsl.exe to use it in the Terminal. If all is successful, you will be able to use the command `make`.
+6) Once the **wsl** is installed, use command wsl.exe to open it in the Windows Terminal. If all is successful, you will be able to use the command `make` in wsl. 
 7) You may need to install gfortran in the wsl as well. The command `sudo apt-get install gfortran` should do the fortran installation. 
+8) Now you can run DAC in wsl. 
 
  
 **For Linux system directly**
