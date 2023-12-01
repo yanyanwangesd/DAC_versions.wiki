@@ -10,3 +10,5 @@ Wiki pages are under development. In addition to the wiki pages here, please fin
     * [VTK files](https://github.com/yanyanwangesd/DAC-weaksurfacelayer/wiki/Visualise-vtk-files-in-Paraview.)
 * Compilation problems
     * [Compile errors for macOS](https://github.com/yanyanwangesd/DAC_versions/wiki/Compile-errors-for-macOS)
+* Advanced users
+    * [Module and Variable Description](https://github.com/yanyanwangesd/DAC_versions/wiki/Module-and-Variable-Description)
