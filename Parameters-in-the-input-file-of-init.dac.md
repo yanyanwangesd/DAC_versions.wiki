@@ -30,7 +30,8 @@ This parameter is given by **_lmax_**. This parameter characterizes the distance
 
 (2) Half of the **_lmax_** should be bigger than the channel head length **_Xc_**. This is because in the _add_and_remove_nodes_2.f90_, the location of new node equal to 50% of the max length between nodes (plus some random perturbation). If **_lmax_**/2 is smaller than **_Xc_**, it will be removed anyway in the routine check of **_amin_**, so if set **_lmax_**/2 smaller than **_Xc_**, it only adds non-necessary computation.
 
-## max_adv, maximum advection velocity. This parameter specifies when a node should be removed when it is too close to the boundary nodes. In the subroutine _add_and_remove_nodes_, an internal node is removed from the model when its distance between the nearest boundary is smaller than the product between max_adv and one timestep. Users should set this value to be 'big enough' based on their simulations when the model has horizontal velocity components (i.e. advection). max_adv should be bigger than the maximum horizontal velocity in the simulation. 
+## max_adv, maximum advection velocity. 
+This parameter specifies when a node should be removed when it is too close to the boundary nodes. In the subroutine _add_and_remove_nodes_, an internal node is removed from the model when its distance between the nearest boundary is smaller than the product between max_adv and one timestep. Users should set this value to be 'big enough' based on their simulations when the model has horizontal velocity components (i.e. advection). max_adv should be bigger than the maximum horizontal velocity in the simulation. 
 
 
 
