@@ -7,9 +7,9 @@ The following gives a brief overview of some the variables in modules and what t
 
 ### Module GEOMETRY (geom)
 
-* **nnode** integer, total number of nodes
+* **nnode** integer, total number of nodes in the working model
 
-* **nnode_max** integer, maximum number of nodes allowed, initialized as 5*nnode
+* **nnode_max** integer, maximum number of nodes allowed, initialized as 5*nnode (may vary in different branches)
 
 * **nnmax** integer, maximum number of neighbour nodes per node, initialized as 12 (a node is a neighbour if they are connected in the triangulation)
 
@@ -18,7 +18,13 @@ maximum elevation of inital landscape
 
 * **x,y,z,u,v,w** arrays, length nnode_max. x,y,z location and elevation of node. u,v,w velocities in respective diretions.
 
-* **fix** array length nnode_max, stores information if point is boundary point. 0 for non-boundary (inner) points. 1, 2, 3 or 4 for left,  right, upper and lower boundary (assuming a rectangular geometry).
+* **fix** array length nnode_max, stores information if point is boundary point. 0 for non-boundary (inner) points. 1, 2, 3 or 4 for left,  right, lower and upper boundary (assuming a rectangular geometry).
+
+* **nb** array length nnode, stores the number of neighbours of a node. A neighbour means it shares a same triangle with the node of interest.
+
+* **nn** pointer array, stores the kth neighbour of a node. for example, nn(k,i).
+
+
 
 ### Module DELAUNAY (del)
 Stores the triangulation
@@ -35,4 +41,11 @@ Stores the triangulation
 * **donors** array, nnode rows and some coloumns (enough). Is initialized with 0s. donors(:,i) has exactly ndon(i) nonzero entries consisting of all donor nodes, rest is zero. 
 For example: Node 5 has 3 donors: 1,7 and 19. That means ndon(5)=3 and donors(:,5)= 1 7 19 0 0 0 ...
 * **receiver** array, length nnode. receiver(i) stores the receiver of node i. Following the previous example, receiver(1) = receiver(7) = receiver(19) = 5. We don't know the receiver of 5. The receiver can be 0, in case of no receiver (e.g. for boundary nodes).
+
+### Module STACK
+* it stores the topological order of nodes. Topological order means a downstream node is always at a lower order than its upstream node. 
+* **order**, the topological order of nodes. For example, if order(k)=i, that means the node i is at order kth. 
+
+
+
 
