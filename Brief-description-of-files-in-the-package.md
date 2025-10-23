@@ -1,6 +1,6 @@
 DAC consists of a set of subroutines and library functions that are wrapped into the main program of **DivideAndCapture**. This wiki page explains briefly the functionality of each subroutine and other files in the package. (wiki page under development)
 
-# What's in the DAC package?
+# What's in the DAC package of the main branch?
 Assume you download the full DAC package from GitHub. A full DAC package folder includes subfolders of _NN_, _RUN5_, _ASCII_, _RESTART_, _HPC_, and a set of .f90 files and other supporting files. Note that the subfolder _RUN5_, _ASCII_, _RESTART_ will be created with successful compilation if they were not initially in the main DAC package folder.
 
 ##  File _**init.dac**_ in the main folder
@@ -74,3 +74,12 @@ The library is crucial to the successful computation of DAC. It has to be first 
 To compile/built the library file **_libnn.a_**, one should run the command of _`make`_ in the directory of the _NN_ folder. The successful compilation will generate a set of object files (.o files) and the library file **_libnn.a_** in the _NN_ folder.
 
 Different compile tools (GCC, gfortran, clang, etc) would build the library slightly differently. Errors may happen if one use the library file that is built on another pc/operation system. Solution is to always build the library file on your own system. 
+
+# What's in the DAC package of the raster-nonlib-input branch?
+
+[Documentation of DAC-rasterinput.pdf](https://github.com/user-attachments/files/23100561/Documentation.of.DAC-rasterinput.pdf)
+
+
+
+
+
